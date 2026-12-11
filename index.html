@@ -128,6 +128,12 @@ button,a{touch-action:manipulation}
 .unbox-title{font-size:clamp(100px,15vw,220px);line-height:1;letter-spacing:-.065em}
 .unbox-title .hero-reaction{font:inherit;letter-spacing:inherit;color:var(--blue)}
 @media(max-width:600px){.unbox-title{font-size:25vw;line-height:1}}
+
+/* Reveal project context in the center of the thumbnail. */
+.portfolio-art .art-tag{inset:0;display:grid;place-items:center;margin:0;padding:28px;border:0;border-radius:0;background:rgba(15,22,28,.62);color:#fff;font-size:clamp(18px,2.1vw,30px);font-weight:700;line-height:1.55;letter-spacing:-.035em;text-align:center;word-break:keep-all;opacity:0;pointer-events:none;transition:opacity .22s ease;text-shadow:0 2px 12px #0005}
+.project:hover .portfolio-art .art-tag,.project:focus-visible .portfolio-art .art-tag{opacity:1}
+@media(hover:none){.portfolio-art .art-tag{opacity:1;align-items:end;background:linear-gradient(transparent 50%,rgba(15,22,28,.78));font-size:16px;padding:22px}}
+@media(prefers-reduced-motion:reduce){.portfolio-art .art-tag{transition:none}}
 </style></head><body><a class="skip" href="#work">작업 목록으로 건너뛰기</a>
 <header class="v2-header"><nav class="header-left" aria-label="작품 및 소개"><a class="nav-link about-nav" href="about.html">ABOUT</a></nav><a class="brand display" href="#home" aria-label="oho!studio 처음으로">oho!<small>studio</small></a><nav class="v2-nav" aria-label="메인 메뉴"><a class="nav-link" href="#contact">CONTACT</a><a class="nav-link" href="https://www.instagram.com/boiledsoyo/" target="_blank" rel="noopener noreferrer">SNS</a></nav></header>
 <main><div class="unbox-track" id="home"><section class="unbox-scene" aria-label="스크롤로 열어보는 oho!studio TV 선물상자">
